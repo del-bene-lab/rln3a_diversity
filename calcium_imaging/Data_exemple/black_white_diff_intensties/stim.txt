@@ -1,0 +1,48 @@
+
+m = 1;
+
+background_projector_module(window, grey, masktex,  datestr(now,'HHMMSS.FFF'), frequency)
+fprintf('n Press enter to finish verificationn');
+input('')
+
+background_projector_module(window, 0, masktex,  datestr(now,'HHMMSS.FFF'), frequency)
+fprintf('n Press enter to start habituationn');
+input('')
+
+
+background_projector_module(window, white, masktex,  datestr(now,'HHMMSS.FFF'), frequency)
+fprintf('n Press enter to startn');
+input('')
+
+time_start = datestr(now,'HHMMSS.FFF');
+fprintf('n started n');
+%start
+
+for i = 13
+pause(60);
+background_projector_module(window, white2, masktex,  time_start, frequency)
+pause(30);
+background_projector_module(window, white, masktex,  time_start, frequency)
+
+pause(60);
+background_projector_module(window, black, masktex,  time_start, frequency)
+pause(30);
+background_projector_module(window, white, masktex,  time_start, frequency)
+
+pause(60);
+background_projector_module(window, white3, masktex,  time_start, frequency)
+pause(30);
+background_projector_module(window, white, masktex,  time_start, frequency)
+
+pause(60);
+background_projector_module(window, white(34), masktex,  time_start, frequency)
+pause(30);
+background_projector_module(window, white, masktex,  time_start, frequency)
+
+pause(60);
+background_projector_module(window, white4, masktex,  time_start, frequency)
+pause(30);
+background_projector_module(window, white, masktex,  time_start, frequency)
+    
+    
+end

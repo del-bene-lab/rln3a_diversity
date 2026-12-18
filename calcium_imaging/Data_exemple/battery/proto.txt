@@ -1,0 +1,74 @@
+
+frequency =
+
+    2.7800   10.0000
+
+
+
+Background_projector. Brightness: 0.5. Time:time in sec : 0.009 . equivalent in frames: 10.025
+
+ Press enter to finish verification
+
+
+
+Background_projector. Brightness: 0. Time:time in sec : 0.001 . equivalent in frames: 10.0028
+
+ Press enter to start habituation
+
+
+
+Background_projector. Brightness: 0.01. Time:time in sec : 0.003 . equivalent in frames: 10.0083
+
+ Press enter to start
+
+
+ started 
+
+
+Background_projector. Brightness: 1. Time:time in sec : 150.005 . equivalent in frames: 427.0139
+
+
+Background_projector. Brightness: 0.01. Time:time in sec : 151.024 . equivalent in frames: 429.8467
+
+
+Background_projector. Brightness: 1. Time:time in sec : 171.032 . equivalent in frames: 485.469
+
+
+MovingBars :
+Bar brightness:0. bar size (px):63.5. bar speed (px/s):128. bar brightness:0. orientation:0. Begining:time in sec : 171.054 . equivalent in frames: 485.5301
+. Begining moving:time in sec : 191.074 . equivalent in frames: 541.1857
+End:time in sec : 196.014 . equivalent in frames: 554.9189
+Bar brightness:0. bar size (px):63.5. bar speed (px/s):128. bar brightness:0. orientation:180. Begining:time in sec : 196.015 . equivalent in frames: 554.9217
+. Begining moving:time in sec : 216.033 . equivalent in frames: 610.5717
+End:time in sec : 220.981 . equivalent in frames: 624.3272
+Bar brightness:0. bar size (px):63.5. bar speed (px/s):128. bar brightness:0. orientation:90. Begining:time in sec : 220.982 . equivalent in frames: 624.33
+. Begining moving:time in sec : 240.999 . equivalent in frames: 679.9772
+End:time in sec : 245.947 . equivalent in frames: 693.7327
+Bar brightness:0. bar size (px):63.5. bar speed (px/s):128. bar brightness:0. orientation:270. Begining:time in sec : 245.948 . equivalent in frames: 693.7354
+. Begining moving:time in sec : 265.965 . equivalent in frames: 749.3827
+End:time in sec : 270.914 . equivalent in frames: 763.1409
+
+
+Background_projector. Brightness: 0.01. Time:time in sec : 270.915 . equivalent in frames: 763.1437
+
+
+Smooth_light_change. brightness :1  is growth rate constant :1  rate :0.1. Start:time in sec : 290.942 . equivalent in frames: 818.8188
+. End:time in sec : 300.814 . equivalent in frames: 846.2629
+
+
+looming :  3Lv : 0.2Size: 2 - 700. Start:time in sec : 330.841 . equivalent in frames: 929.738
+. End:time in sec : 334.447 . equivalent in frames: 939.7627
+
+
+Background_projector. Brightness: 1. Time:time in sec : 334.464 . equivalent in frames: 939.8099
+
+
+looming :  3Lv : 1Size: 2 - 600. Start:time in sec : 364.486 . equivalent in frames: 1023.2711
+. End:time in sec : 370.231 . equivalent in frames: 1039.2422
+
+
+Background_projector. Brightness: 1. Time:time in sec : 370.249 . equivalent in frames: 1039.2922
+
+
+Smooth_light_change. brightness :0  is growth rate constant :1  rate :0.2. Start:time in sec : 400.268 . equivalent in frames: 1122.745
+. End:time in sec : 405.18 . equivalent in frames: 1136.4004
